@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planet Hopper G0185</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <header id="hud">
+      <div class="hud-item">
+        <span class="label">SECTOR</span>
+        <span id="hud-level" class="value">1</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">SCORE</span>
+        <span id="hud-score" class="value">0</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">FUEL</span>
+        <div class="fuel-bar-bg">
+          <div id="hud-fuel" class="fuel-bar-fill"></div>
+        </div>
+      </div>
+      <div class="hud-item">
+        <button id="btn-mute" class="hud-btn" title="Toggle Sound">🔊</button>
+        <button id="btn-restart" class="hud-btn" title="Restart Level">↻</button>
+      </div>
+    </header>
+
+    <canvas id="game-canvas" width="960" height="600"></canvas>
+
+    <div id="overlay" class="overlay">
+      <div class="overlay-card">
+        <h1 id="overlay-title">PLANET HOPPER <span class="accent">G0185</span></h1>
+        <p id="overlay-subtitle">
+          Launch from planet to planet using gravity wells.<br />
+          Reach the <span class="target-text">Warp Gate</span> before your fuel runs out!
+        </p>
+        <div class="controls-hint">
+          <span><strong>Click &amp; Drag</strong> (or Touch) on the ship to aim &amp; launch</span>
+          <span><strong>R</strong> to Restart &bull; <strong>M</strong> to Mute</span>
+        </div>
+        <button id="btn-start" class="primary-btn">LAUNCH MISSION</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Levels -->
+  <script src="levels/levels.js"></script>
+  <!-- Game Logic -->
+  <script src="js/audio.js"></script>
+  <script src="js/physics.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
